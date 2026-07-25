@@ -52207,6 +52207,7 @@ header.sticky {
       -ms-flex-pack: start;
           justify-content: start;
   gap: 35px;
+
 }
 @media (max-width: 991px) {
   .footer-nav {
@@ -52228,7 +52229,7 @@ header.sticky {
     font-size: 16px;
   }
 }
-.footer-nav a:hover {
+.footer-nav a:hover, .footer-nav a.active {
   color: var(--theme);
 }
 
